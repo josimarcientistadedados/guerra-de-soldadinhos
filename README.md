@@ -7,3 +7,4 @@ Jogo de estratégia vertical em um único arquivo HTML, para celular. Funciona o
 - Cada carta recruta 2 tropas; o botão de baixo recruta 6. O dragão vem em dupla.
 - Sem limite de tropas nem de tempo. Vence quem levar 40 tropas além da linha inimiga.
 - 1 jogador (Fácil, Médio, Difícil) ou 2 jogadores no mesmo celular.
+- Botão de tela cheia no canto direito (em navegadores compatíveis).
